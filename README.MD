@@ -5,17 +5,27 @@ Welcome to **GeoCalc Pro V13**, a state-of-the-art, interactive calculation engi
 
 Say goodbye to clunky, outdated spreadsheets. Whether you're balancing active earth pressures or trying to nail down that perfect embedment depth, GeoCalc Pro does the heavy lifting so you can focus on the design. 🏗️
 
+
+
+---
+
+## 🛑 Proprietary & Closed Source
+
+**NOTICE:** This software is closed source and proprietary. 
+
+Access, usage, modification, or distribution of this tool is **strictly prohibited without explicit written permission** from the authors. If you wish to utilize GeoCalc Pro V13 for your projects, you must contact Structured Design and Consulting to request authorization.
+
 ---
 
 ## 🎯 Where Can It Be Used?
 
-GeoCalc Pro is designed for structural and geotechnical engineers dealing with earth-retaining structures, specifically tuned for compliance with **Ohio DOT (ODOT)** and **AASHTO** standards.
+GeoCalc Pro is designed specifically for structural and geotechnical engineers dealing with complex earth-retaining structures. It is heavily tuned for jurisdictions following **Ohio DOT (ODOT)** and **AASHTO** standards.
 
 * **Highway & Infrastructure Projects:** Fully compliant with the ODOT Geotechnical Design Manual (July 2025) and Bridge Design Manual (Section 307).
-* **Deep Excavations:** Design temporary shoring systems including cantilever, anchored, or braced walls.
-* **Permanent Retaining Walls:** Calculate precise embedment and structural requirements, complete with 75-year design life corrosion checks.
+* **Deep Excavations:** Safely and efficiently design temporary shoring systems, including cantilever, anchored, or braced walls.
+* **Permanent Retaining Walls:** Calculate precise embedment and structural requirements, complete with automated 75-year design life corrosion checks.
 * **Value Engineering & Rapid Prototyping:** Instantly test "what-if" scenarios by modifying soil layers, surcharges, and pile types in real-time.
-* **Site-Specific Constraints:** Effortlessly manage complex groundwater tables, heavy traffic surcharges, or adjacent foundations.
+* **Site-Specific Constraints:** Effortlessly manage complex groundwater tables, heavy traffic surcharges, and adjacent foundation loads.
 
 ---
 
@@ -56,11 +66,21 @@ No more guessing what the numbers mean. GeoCalc Pro generates beautiful, interac
 
 ---
 
-## 🚀 Getting Started
+## 📖 Methodology & Code Citations
+Calculations inside GeoCalc Pro reference the following industry standards:
+* **ODOT Geotechnical Design Manual** (July 2025)
+* **ODOT Bridge Design Manual** (Section 307)
+* **AASHTO LRFD Bridge Design Specifications** (2024)
+* **USS Steel Sheet Piling Design Manual**
+* **Terzaghi-Peck-Mesri** Soil Mechanics in Engineering Practice
 
-To fire up GeoCalc Pro on your local machine:
+---
 
-1. **Clone the repository** (or download the source file).
-2. **Install the required dependencies:**
-   ```bash
-   pip install streamlit numpy pandas plotly
+<div align="center">
+  <br>
+  <a href="https://www.structureddesignco.com/" style="text-decoration: none;">
+    <kbd style="background-color: #f6f8fa; border: 1px solid #d0d7de; border-bottom-color: #8c959f; border-radius: 6px; box-shadow: inset 0 -1px 0 #8c959f; color: #24292f; display: inline-block; font-size: 14px; line-height: 1.5; padding: 5px 10px; font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;">
+      Created by: Vijay Parmar for Structure Design and Consulting
+    </kbd>
+  </a>
+</div>
