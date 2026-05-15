@@ -8,7 +8,7 @@ import json
 from datetime import datetime
 
 # ═══════════════════════════════════════════════════════════════════════════════
-# GEOCALC PRO V11 — ODOT/AASHTO LRFD SHORING SUITE
+# GEOCALC PRO V13 — ODOT/AASHTO LRFD SHORING SUITE
 # ODOT GDM July 2025 · AASHTO LRFD 2024 · BDM Section 307
 # ═══════════════════════════════════════════════════════════════════════════════
 st.set_page_config(page_title="GeoCalc Pro V13 | ODOT LRFD", layout="wide",
@@ -727,7 +727,7 @@ with st.expander("💧 Water & Surcharge", expanded=_exp_default if _exp_default
     if sm=="Strip":
         sx=c7.number_input("Strip X (ft)",0.,100.,5.,help="Distance from wall face to near edge of strip load")
         sw=c8.number_input("Strip W (ft)",.5,100.,10.,help="Width of strip load parallel to wall")
-        sq=st.number_input("Strip q (ksf)",0.,10.,.5,help="Intensity of strip surcharge")
+        sq=st.number_input("Strip q (ksf)",0.,10.,.25,help="Intensity of strip surcharge")
     elif sm=="Line":
         lx2=c7.number_input("Line X (ft)",.5,100.,5.,help="Horizontal distance from wall to line load")
         lQ2=c8.number_input("Line Q (kip/ft)",0.,100.,5.,help="Line load intensity per unit length")
